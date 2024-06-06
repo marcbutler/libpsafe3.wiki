@@ -1,0 +1,7 @@
+= Welcome to the psafe wiki!
+
+This is how the command is used.
+
+----
+$ ./psafe mysafe.psafe3
+----
