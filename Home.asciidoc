@@ -1,7 +1,8 @@
-= Welcome to the psafe wiki!
+= Welcome to the libpsafe3 wiki!
 
-This is how the command is used.
+The project will build static and shared libraries for Unix and MacOS. Windows is not supported.
 
+== Dump command usage
 ----
 $ ./psafe mysafe.psafe3
 ----
